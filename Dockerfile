@@ -16,6 +16,7 @@ RUN apk add --no-cache \
     less \
     nodejs-current \
     openssh \
+    qpdf \
     typst \
     vips
 
