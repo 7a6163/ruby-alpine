@@ -15,7 +15,7 @@ and to GitHub Container Registry as `ghcr.io/7a6163/ruby-alpine`.
 | Bundler | `4.1.0` |
 | Build toolchain | `build-base`, `curl-dev`, `cmake` — for compiling native gem extensions |
 | Database | `postgresql-dev` headers (for the `pg` gem) |
-| Graphics / PDF | `cairo-dev`, `imagemagick`, and a static `wkhtmltopdf` binary |
+| Graphics / PDF | `cairo-dev`, `imagemagick`, `qpdf`, and a static `wkhtmltopdf` binary |
 | Version control | `git`, `libgit2-dev` (for `rugged`) |
 | JavaScript | `nodejs-current` |
 | Other | `tzdata`, `openssh`, `less` |
